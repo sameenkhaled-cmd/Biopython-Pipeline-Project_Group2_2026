@@ -1,25 +1,64 @@
-# Biopython-Pipeline-Project_Group2_2026
-In silico identification and functional characterisation of TSA47 from the Gram-negative bacterium- Orientia tsutsugamushi, etiological agent for causing Scrub typhus, a neglected tropical disease using sequence analysis and homology based annotation. This project was performed using Biopython. There are majorly 6 steps in the project among which, the most important step is to choose a nucleotide sequence or a protein sequence of choice. For this project, disease-related protein was therefore chosen as the query sequence. Visual Studio Code was used for writing the code with Biopython installed as plugin. 
+# In silico Identification and Functional Characterisation of TSA47 from *Orientia tsutsugamushi*
+
+**Group Bioinformatics Project** | 2026
+
+## Overview
+This project focuses on the *in silico* identification and functional characterisation of **TSA47**, a protein from the Gram-negative bacterium *Orientia tsutsugamushi*, the etiological agent of scrub typhus (a neglected tropical disease).  
+
+Using **Biopython**, the project performs sequence analysis, homology-based annotation, and evolutionary investigation of the target protein.
+
+## Objectives
+- Retrieve and process nucleotide/protein sequence data
+- Perform homology and similarity searches using BLAST
+- Identify closest homologs and conserved regions
+- Conduct functional annotation based on homology
+- Derive evolutionary insights from related sequences
+- Build a modular and reproducible bioinformatics pipeline
+
+## Key Steps
+1. Selection of disease-related protein sequence (TSA47)
+2. Sequence retrieval and file handling (FASTA / GenBank)
+3. Homology search using BLAST
+4. Identification of conserved regions and closest homologs
+5. Functional annotation
+6. Evolutionary analysis and interpretation
+
+## Tools & Technologies
+- **Python** + **Biopython**
+- BLAST
+- UniProt (for annotation support)
+- Visual Studio Code
+
+## Repository Structure
+├── Data/           # Input files (.fasta, .gb, .txt, .xml)
+├── Analysis/       # Python scripts (.py)
+├── Results/        # Output files (.txt)
+└── README.md
+text
 
 ## My Contribution
+This repository is a fork of a collaborative group project.  
 
-This repository is a fork of a collaborative bioinformatics project.
+My individual contributions included:
+- Homology and similarity searches using BLAST
+- Identification of closest homologs, conserved regions, and evolutionary signals
+- Functional annotation based on homology
+- Contribution to modular code structure and documentation
 
-My contributions included:
+The project was completed collaboratively by all team members.
 
-- Homology search using BLAST
-- Similarity search using BLAST
-- Identifying closest homologs,conserved regions and evolutionary hints
-- Functional annotation from homology
-- Evolutionary insights of the closest homologs
+## Presentation
+The project was presented as a PowerPoint presentation.  
+A PDF version of the slides is available in the repository.
 
-The original project was completed collaboratively by all team members.
+**Watch the presentation here:**  
+[YouTube Presentation Link](https://www.youtube.com/watch?v=Kj_IcbfUwSQ&list=PLDo-UhNUEeZ3x6dOxJVMBuiwa2bpyT6ji&index=15&t=1063s)
 
-**The Organisation of the respective data files is as follows:**
-1. Data folder: has all the input files which have been used in the syntax included within the .py files. These files will    
-   have .fasta, .gb, .txt, .md or .xml as extension.
-2. Analysis: has all the files with respective systax codes. These files have .py as extension.
-3. Results: has all the results files which need to be described as text with the extension .txt.
-4. README.md: has all the necessary information needed to comprehend this project independently.
+## How to Use
+1. Clone the repository
+2. Install required packages (`biopython`, etc.)
+3. Place input files in the `Data/` folder
+4. Run the scripts available in the `Analysis/` folder
 
-*Note*: The project was presented also as a powerpoint slide, which has also been uploaded as PDF file in the main repository.
+## License
+This project is intended for educational and learning purposes.
